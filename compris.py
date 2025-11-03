@@ -1,0 +1,36 @@
+a=10
+b=9
+print(a==b)
+c=4
+d=3
+print(c!=d)
+e=5
+f=6
+print(e>f)
+g=7
+h=9
+print(g<h)
+i=10
+j=11
+print(i>=j)
+k=15
+l=20
+print(k<=l)
+m=500
+n=400
+print(m==n)
+p=300
+q=200
+print(p!=q)
+r=56
+s=59
+print(r>s)
+t=678
+u=987
+print(t>=u)
+v=25
+w=30
+print(v<=w)
+x = 50
+y = 45
+print(x<y)

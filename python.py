@@ -1,0 +1,24 @@
+5+5
+print ("hello world")
+x=6
+X="NAME"
+print(x)
+print(X)
+print(type(x))
+print(type(X))
+x,y,z="john","amal","anju"
+print(x)
+print(y)
+print(z)
+print(x,y,z)
+x=y=z="anju"
+print(x)
+print(y)
+print(z)
+fruits=["apple","orange","grape","jackfruit","watermelon"]
+a,b,c,d,e=fruits
+print(a)
+print(b)
+print(c)
+print(d)
+print(e)
